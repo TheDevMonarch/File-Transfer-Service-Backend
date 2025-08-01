@@ -2,13 +2,12 @@ import nodemailer from 'nodemailer';
 
 export const sendEmail = async (req, res) => {
   const { toEmail, pass } = req.body;
-
-  const isValidPass = pass === process.env.PASS;
-  if (!isValidPass) {
-    return res.status(403).json({ message: 'Invalid password' });
-  }
-
   const files = req.files;
+  const isValid = pass === process.env.PASS;
+  if(!isValid){
+    return res.status(403).json({message: "Invalid Password"});
+  }
+  
   if (!toEmail) {
     return res.status(400).json({ message: 'Missing toEmail' });
   }
