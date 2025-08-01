@@ -18,5 +18,8 @@ app.use(cors({
 app.use(express.json());
 app.use('/api/send', emailRoutes);
 
+app.get('/', (req, res) => {
+  res.send('Welcome to the File Transfer Service API');
+});
 
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
