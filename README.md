@@ -22,6 +22,14 @@ A secure, login-free file transfer service built using Node.js, Express, and Nod
 
 ---
 
+## 📡  API Route
+
+| Method | Endpoint                             | Description                      | 
+|--------|--------------------------------------|----------------------------------|
+| POST   | `/api/send`                 | send files via mail               |
+
+---
+
 ## 📦 Folder Structure
 
 ```
