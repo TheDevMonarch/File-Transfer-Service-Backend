@@ -10,6 +10,7 @@ const upload = multer({
   limits: { files: 10 },
 });
 
+//@api - /api/send
 router.post('/', upload.array('files', 10), sendEmail);
 
 export default router;
