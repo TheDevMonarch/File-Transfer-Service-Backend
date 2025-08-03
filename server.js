@@ -16,6 +16,8 @@ app.use(cors({
   credentials: true
 }));
 app.use(express.json());
+
+//send email route
 app.use('/api/send', emailRoutes);
 
 app.get('/', (req, res) => {
